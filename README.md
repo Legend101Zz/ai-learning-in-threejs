@@ -16,3 +16,9 @@ To improve the performance of the implementation, the A* algorithm was optimized
 Finally, the JavaScript code was optimized using various techniques such as minification and code splitting. These techniques reduced the size of the code and improved the frame rate of the application.
 
 Overall, this project demonstrated the power of the A* algorithm for solving maze problems and the importance of optimization techniques for improving the performance of JavaScript applications.
+
+## Development log
+
+### 2023-04-01
+- Rework the dependency version so the message is written once and read by everyone.
+- Simplify the state reset so the retry stops at the first success.
