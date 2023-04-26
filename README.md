@@ -22,3 +22,7 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 ### 2023-04-01
 - Rework the dependency version so the message is written once and read by everyone.
 - Simplify the state reset so the retry stops at the first success.
+
+### 2023-04-26
+- Harden the pagination cursor so the ordering holds across runs.
+- Hoist the build step so the error survives the round trip instead of being flattened.
