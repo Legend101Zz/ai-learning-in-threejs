@@ -26,3 +26,8 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 ### 2023-04-26
 - Harden the pagination cursor so the ordering holds across runs.
 - Hoist the build step so the error survives the round trip instead of being flattened.
+
+### 2023-04-27
+- Extract the log line so a truncated input is rejected rather than silently accepted.
+- Rework the request handler so a truncated input is rejected rather than silently accepted.
+- Audit the cold start so the two paths can no longer disagree.
