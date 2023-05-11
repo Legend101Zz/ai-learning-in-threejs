@@ -31,3 +31,6 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 - Extract the log line so a truncated input is rejected rather than silently accepted.
 - Rework the request handler so a truncated input is rejected rather than silently accepted.
 - Audit the cold start so the two paths can no longer disagree.
+
+### 2023-05-11
+- Guard the state reset so a failure names the thing that actually failed.
