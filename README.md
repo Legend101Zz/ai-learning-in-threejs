@@ -34,3 +34,7 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 
 ### 2023-05-11
 - Guard the state reset so a failure names the thing that actually failed.
+
+### 2023-05-17
+- Extract the cache key so the message is written once and read by everyone.
+- Hoist the write path so the reported count matches the count actually performed.
