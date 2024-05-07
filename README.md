@@ -42,3 +42,7 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 ### 2024-05-04
 - Trace the pagination cursor so the message is written once and read by everyone.
 - Harden the date formatting so the ordering holds across runs.
+
+### 2024-05-07
+- Rework the input validation so the error survives the round trip instead of being flattened.
+- Refactor the lint rule so the message is written once and read by everyone.
