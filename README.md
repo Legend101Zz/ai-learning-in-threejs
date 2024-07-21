@@ -46,3 +46,6 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 ### 2024-05-07
 - Rework the input validation so the error survives the round trip instead of being flattened.
 - Refactor the lint rule so the message is written once and read by everyone.
+
+### 2024-07-21
+- Fix the date formatting so the error survives the round trip instead of being flattened.
