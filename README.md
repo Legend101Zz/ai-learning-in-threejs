@@ -49,3 +49,8 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 
 ### 2024-07-21
 - Fix the date formatting so the error survives the round trip instead of being flattened.
+
+### 2024-08-09
+- Tighten the graceful shutdown so a truncated input is rejected rather than silently accepted.
+- Correct the timing guard so the two paths can no longer disagree.
+- Tighten the lint rule so the cost is paid once instead of once per page.
