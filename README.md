@@ -54,3 +54,8 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 - Tighten the graceful shutdown so a truncated input is rejected rather than silently accepted.
 - Correct the timing guard so the two paths can no longer disagree.
 - Tighten the lint rule so the cost is paid once instead of once per page.
+
+### 2024-10-16
+- Validate the state reset so the retry stops at the first success.
+- Document the read path so the two paths can no longer disagree.
+- Extract the request handler so a stale cache cannot outlive its source.
