@@ -59,3 +59,6 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 - Validate the state reset so the retry stops at the first success.
 - Document the read path so the two paths can no longer disagree.
 - Extract the request handler so a stale cache cannot outlive its source.
+
+### 2024-10-30
+- Harden the file watcher so the same input no longer produces two different results.
