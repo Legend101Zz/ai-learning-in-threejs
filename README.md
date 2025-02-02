@@ -62,3 +62,8 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 
 ### 2024-10-30
 - Harden the file watcher so the same input no longer produces two different results.
+
+### 2025-02-02
+- Audit the input validation so the narrow case stops going through the wide path.
+- Document the config loader so the message is written once and read by everyone.
+- Audit the graceful shutdown so a truncated input is rejected rather than silently accepted.
