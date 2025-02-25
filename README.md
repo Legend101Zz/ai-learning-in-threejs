@@ -67,3 +67,7 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 - Audit the input validation so the narrow case stops going through the wide path.
 - Document the config loader so the message is written once and read by everyone.
 - Audit the graceful shutdown so a truncated input is rejected rather than silently accepted.
+
+### 2025-02-25
+- Trace the graceful shutdown so the retry stops at the first success.
+- Rework the error message so the narrow case stops going through the wide path.
