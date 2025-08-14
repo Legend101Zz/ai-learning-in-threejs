@@ -71,3 +71,6 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 ### 2025-02-25
 - Trace the graceful shutdown so the retry stops at the first success.
 - Rework the error message so the narrow case stops going through the wide path.
+
+### 2025-08-14
+- Rework the cold start so a stale cache cannot outlive its source.
