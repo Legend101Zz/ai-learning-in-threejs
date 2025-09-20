@@ -74,3 +74,8 @@ Overall, this project demonstrated the power of the A* algorithm for solving maz
 
 ### 2025-08-14
 - Rework the cold start so a stale cache cannot outlive its source.
+
+### 2025-09-20
+- Guard the config loader so the retry stops at the first success.
+- Pin the pagination cursor so the ordering holds across runs.
+- Harden the null check so the same input no longer produces two different results.
